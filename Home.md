@@ -1,1 +1,1 @@
-Welcome to the Fall-ASE-2017 wiki!
+Welcome to the Spring-ASE-2017 wiki!
