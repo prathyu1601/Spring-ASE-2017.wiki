@@ -31,7 +31,13 @@ _4. Sends media messages to friends_
 ![Iteration3](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-1/Documentation/Images/AnalyticsGraph-3.png)
 ![Iteration3-1](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-1/Documentation/Images/AnalyticsGraph-3-1.png)
 
-**3) Create Wiki page. Create a wiki page for your lab assignment through Github.**
+**3. Create Wiki page. Create a wiki page for your lab assignment through Github.**
+
+https://github.com/prathyu1601/Spring-ASE-2017/wiki/ASE-Lab-Assignment-1
+
+**4. Create GitHub Account. Create a repository in remote Github. Clone it to local machine.**
+**Create 2 (Source and Documentation) directories in local github. Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github.**
+
 
 
 
