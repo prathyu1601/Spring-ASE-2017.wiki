@@ -14,10 +14,10 @@ _4. Sends media messages to friends_
 
 **2. Using ZenHub tool create a board, 3 iterations, at least 5 tasks and show the analytics graph.** 
 
-* • Under ASE-Lab-Assignments repository 3 milestones are created as Iteration 1, Iteration 2 and Iteration 3. 
-* • Each Milestone is created with Start Date and End Date. 
-* • Under each Milestone 5 tasks are created.
-* • Each task is given a Story Point i.e. an estimate which is used measure the effort required to implement tasks.
+*  Under ASE-Lab-Assignments repository 3 milestones are created as Iteration 1, Iteration 2 and Iteration 3. 
+*  Each Milestone is created with Start Date and End Date. 
+*  Under each Milestone 5 tasks are created.
+*  Each task is given a Story Point i.e. an estimate which is used measure the effort required to implement tasks.
 
 ![milestones](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-1/Documentation/Images/Milestones.jpg)
 ![boards](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-1/Documentation/Images/Boards.jpg)
