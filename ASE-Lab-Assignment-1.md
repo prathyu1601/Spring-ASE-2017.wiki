@@ -4,19 +4,19 @@
 
                              _Class diagram for chat application_
 _The following class diagram describes how user_
-_1.Create and manage account	
-_2.Add friends
-_3.Create groups and add friends to group
-_4.Sends media messages to friends
+_* 1.Create and manage account	_
+_* 2.Add friends_
+_* 3.Create groups and add friends to group_
+_* 4.Sends media messages to friends_
 
 ![class diagram](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-1/Documentation/Images/ClassDiagram.JPG)
 
 **2. Using ZenHub tool create a board, 3 iterations, at least 5 tasks and show the analytics graph.** 
 
-• Under ASE-Lab-Assignments repository 3 milestones are created as Iteration 1, Iteration 2 and Iteration 3. 
-• Each Milestone is created with Start Date and End Date. 
-• Under each Milestone 5 tasks are created.
-• Each task is given a Story Point i.e. an estimate which is used measure the effort required to implement tasks.
+* • Under ASE-Lab-Assignments repository 3 milestones are created as Iteration 1, Iteration 2 and Iteration 3. 
+* • Each Milestone is created with Start Date and End Date. 
+* • Under each Milestone 5 tasks are created.
+* • Each task is given a Story Point i.e. an estimate which is used measure the effort required to implement tasks.
 
 ![milestones](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-1/Documentation/Images/Milestones.jpg)
 ![boards](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-1/Documentation/Images/Boards.jpg)
