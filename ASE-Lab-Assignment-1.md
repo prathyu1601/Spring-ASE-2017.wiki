@@ -38,6 +38,12 @@ https://github.com/prathyu1601/Spring-ASE-2017/wiki/ASE-Lab-Assignment-1
 **4. Create GitHub Account. Create a repository in remote Github. Clone it to local machine.**
 **Create 2 (Source and Documentation) directories in local github. Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github.**
 
+* New repository Spring-ASE-2017 is created in remote Github and is cloned to local machine.
+* Two folders Documentation and Source is created and the Lab-1 Assignment documentation is placed in Documentation folder.
+* All these changes done in local machine is cloned to remote Github.
+
+
+
 
 
 
