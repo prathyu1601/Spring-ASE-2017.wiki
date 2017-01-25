@@ -1,9 +1,0 @@
-This folder contains all the documents and images related to Lab 1
-
-  1. Creating Class diagram for Chat Application
-
-  2. Creating Board,Iterations,Tasks using Zenhub tool
-
-  3. Creating Wi-ki page
-
-  4. Cloning information from local to remote machine and vice-versa
