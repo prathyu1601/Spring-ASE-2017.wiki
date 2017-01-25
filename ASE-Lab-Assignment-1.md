@@ -4,10 +4,10 @@
 
                              _Class diagram for chat application_
 _The following class diagram describes how user_
-_* 1.Create and manage account	_
-_* 2.Add friends_
-_* 3.Create groups and add friends to group_
-_* 4.Sends media messages to friends_
+1. Create and manage account
+1. Add friends
+1. Create groups and add friends to group
+1. Sends media messages to friends
 
 ![class diagram](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-1/Documentation/Images/ClassDiagram.JPG)
 
