@@ -41,6 +41,8 @@ https://github.com/prathyu1601/Spring-ASE-2017/wiki/ASE-Lab-Assignment-1
 * New repository Spring-ASE-2017 is created in remote Github and is cloned to local machine.
 * Two folders Documentation and Source is created and the Lab-1 Assignment documentation is placed in Documentation folder.
 * All these changes done in local machine is cloned to remote Github.
+![remoteGit](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-1/Documentation/Images/remoteGit.JPG)
+![remotegit1](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-1/Documentation/Images/remoteGit1.JPG)
 
 
 
