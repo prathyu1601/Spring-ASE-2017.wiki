@@ -24,6 +24,6 @@ Class Id:75
 * **Registration Page**
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-2/Documentation/Images/RegisterPage.JPG)
 * **Home Page**
-https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-2/Documentation/Images/HomePage.JPG
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-2/Documentation/Images/HomePage.JPG)
 
 * Finally quality check of files is performed in JSLint
