@@ -11,7 +11,7 @@ Class Id:75
 * Home Page: This is the wireframe for Home page where user can get directions and weather for source & destination points.
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-2/Documentation/Images/HomeWf.JPG)
 
-1. Create a web application with at least 3 pages.
+2. Create a web application with at least 3 pages.
 
 Login: Create 2 buttons login, register.On clicking register button, page needs to transition to register page. On clicking login, it navigates to home page.
 
