@@ -1,5 +1,4 @@
 Name: Prathyusha Pottabathula
-
 Class Id:75
 
 Creating Wireframes for Login,Register,Home Pages using Creately
