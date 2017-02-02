@@ -26,4 +26,6 @@ Class Id:75
 * **Home Page**
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-2/Documentation/Images/HomePage.JPG)
 
+* Local Storage
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-2/Documentation/Images/Prathyusha-localstorage.JPG)
 * Finally quality check of files is performed in JSLint
