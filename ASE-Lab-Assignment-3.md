@@ -3,7 +3,7 @@ Class Id: 75 <br/>
 
 ***
 **API's Used:**
-_____________
+============
 
 **Social Login:** Oauth,Google API,Facebook API
 **Mash Up:** Spotify Music API , Alchemy News API
