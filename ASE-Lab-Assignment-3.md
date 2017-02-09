@@ -4,7 +4,7 @@ Class Id: 75 <br/>
 ***
 **API's Used:**
 
-**Social Login:** Oauth,Google API,Facebook API
+**Social Login:** Oauth,Google API,Facebook API<br/>
 **Mash Up:** Spotify Music API , Alchemy News API
 
 **Languages/Software Used:**
@@ -50,7 +50,10 @@ WebStorm, HTML, CSS, JavaScript, Angular JS, AJAX, Bootstrap.
 
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab3/Documentation/Images/7.JPG)
 
+* UI using WireFrame Tool:
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab3/Documentation/Images/sociallogin.png)
 
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab3/Documentation/Images/mashup.png)
 
 
 
