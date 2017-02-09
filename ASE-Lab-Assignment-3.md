@@ -3,14 +3,13 @@ Class Id: 75 <br/>
 
 ***
 **API's Used:**
-============
 
 **Social Login:** Oauth,Google API,Facebook API
 **Mash Up:** Spotify Music API , Alchemy News API
 
 **Languages/Software Used:**
 
-WebStorm, HTML, CSS, JavaScript, Angular JS, AJAX, JLint, Bootstrap.
+WebStorm, HTML, CSS, JavaScript, Angular JS, AJAX, Bootstrap.
 
 **Application Description:**
 
