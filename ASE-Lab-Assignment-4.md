@@ -1,9 +1,9 @@
-                                                    ANDRIOD APPLICATION
+                                               ANDRIOD APPLICATION
 
 ***
 Class Id: 75 <br/>
 Student Name: Prathyusha Pottabathula
 
 ***
-_API/Software Used:_
+<u>API/Software Used:</u>
 
