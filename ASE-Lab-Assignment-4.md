@@ -15,7 +15,7 @@ Android Studio,Java,YouTube API
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-4/Documentation/Images/login.JPG)
 * If the user has not entered any username/password the Login will be failed and validations will be thrown.
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-4/Documentation/Images/LoginMandate.JPG)
-* Also login will be failed if the user has not entered valid email address (Eg: Should contain '@' symbol).
+* Also login will be failed if the user has not entered valid email address (Eg: Should contain '@'symbol).
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-4/Documentation/Images/LoginEmail.JPG)
 * If the user doesn't have an account, the he has to click on 'NOT REGISTERED? SIGN UP!' buttom, then the user will be redirected to Registration Page.
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-4/Documentation/Images/Registration.JPG)
