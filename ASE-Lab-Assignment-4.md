@@ -21,7 +21,7 @@ Android Studio,Java,YouTube API
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-4/Documentation/Images/Registration.JPG)
 * The users enter Name,Email Id,Password and clicks on 'REGISTER' button. 
 * If the users enters all mandatory details in Login Page/Registration Page and clicks on Login he will be redirected to API page.
-![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-4/Documentation/Images/api1.JPG)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-4/Documentation/Images/lab4API.JPG)
 * User clicks on 'PLAY VIDEO' button and then video plays.
 
 
