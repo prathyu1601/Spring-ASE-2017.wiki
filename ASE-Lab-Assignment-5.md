@@ -21,7 +21,11 @@ Android Studio,Google Maps API
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-5/Documentation/Images/LoginEmail.JPG)
 
 * If the user doesn't have account then he has to click on 'NOT REGISTERED?SIGN UP!' link, which will be redirected to registration page. In the registration page the user can upload image from Camera/Library and he has to enter all the details such as Name,Email,Password,Address. If the user clicks on profile icon then the options Take Photo/Choose from Library options will be given to user.
-![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-5/Documentation/Images/lab5-2.JPG) ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-5/Documentation/Images/lab5-1.JPG)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-5/Documentation/Images/lab5-2.JPG) 
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-5/Documentation/Images/lab5-1.JPG)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-5/Documentation/Images/lab5-3.JPG)
+
+
 
 
 
