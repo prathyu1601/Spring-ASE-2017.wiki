@@ -17,6 +17,8 @@ Android Studio,Google Maps API
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-5/Documentation/Images/Registration.JPG)
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-5/Documentation/Images/home.JPG)
 
+* In the Login page the user can Login by giving Email-id and Password.
+
 
 
 
