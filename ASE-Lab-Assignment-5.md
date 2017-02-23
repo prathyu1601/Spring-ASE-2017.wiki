@@ -1,8 +1,8 @@
-                 **Android Application - Image Population and Custom Marker**
+**Android Application - Image Population and Custom Marker**
 
 ***
 
-Class Id : 75
+Class Id : 75<br/>
 Name : Prathyusha Pottabathula
 
 ***
