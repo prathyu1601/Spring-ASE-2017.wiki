@@ -17,3 +17,8 @@ Google Maps API,Android Studio
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-6/Documentation/Images/1.jpeg)
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-6/Documentation/Images/4.jpeg)
 
+* Open smartwatch wear app in phone and connect it through android device. The app permissions are given by the user.
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-6/Documentation/Images/location%20access.png)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-6/Documentation/Images/LocationAccess.PNG)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-6/Documentation/Images/smart%20watch.jpg)
+
