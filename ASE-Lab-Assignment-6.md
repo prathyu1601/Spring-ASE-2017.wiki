@@ -5,4 +5,6 @@ Name: Prathyusha Pottabathula <br/>
 Class Id: 75
 
 ***
-To develop a Cardboard App: 360 Video Viewer with additional features of spatial audio, head tracking, input event handling, game using Android Studio, Java, Google maps API
+The aim of the tutorial is to develop a Cardboard App: 360 Video Viewer with additional features of spatial audio, head tracking, input event handling, game using Android Studio, Java, Google maps API.
+
+Screenshots:
