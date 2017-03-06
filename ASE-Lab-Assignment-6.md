@@ -20,5 +20,13 @@ Google Maps API,Android Studio
 * Open smartwatch wear app in phone and connect it through android device. The app permissions are given by the user.
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-6/Documentation/Images/location%20access.png)
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-6/Documentation/Images/LocationAccess.PNG)
+* Treasure Hunt
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-6/Documentation/Images/5.png)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-6/Documentation/Images/3.png)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-6/Documentation/Images/4.png)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-6/Documentation/Images/6.png)
+* If user finds the treasure then following is displayed.
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-6/Documentation/Images/7.png)
+
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-6/Documentation/Images/smart%20watch.jpg)
 
