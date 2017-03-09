@@ -25,6 +25,7 @@ In this application user can search for a movie or a TV show and get details of 
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-7/Documentation/Images/lab7one.JPG)
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-7/Documentation/Images/lab7two.JPG)
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-7/Documentation/Images/lab7five.JPG)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-7/Documentation/Images/lab7six.JPG)
 
 * Android View
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-7/Documentation/Images/Screenshot_20170308-105959.png)
