@@ -34,4 +34,9 @@ In this application user can search for a movie or a TV show and get details of 
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-7/Documentation/Images/Screenshot_20170308-110050.png)
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-7/Documentation/Images/Screenshot_20170308-110115.png)
 
+* The below are few test cases that are executed on the application using Karma.
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-7/Documentation/Images/TestCases.jpg)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-7/Documentation/Images/karma.JPG)
+
+
 
