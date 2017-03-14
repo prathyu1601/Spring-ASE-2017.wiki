@@ -35,6 +35,24 @@ If the user doesn't enter username or password and clicks on Login button, an al
 Once the user logs in successfully he/she is redirected to home page where they can search about TV shows or movies.
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/lab8five.JPG)
 
+* Android view
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/Screenshot_20170308-105959.png)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/Screenshot_20170308-111253.png)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/Screenshot_20170308-110039.png)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/Screenshot_20170308-110050.png)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/Screenshot_20170308-110115.png)
+
+* Splash screen
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/14689021_1170221973054995_1301756340_o.png)
+
+* YSLOW
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/statisticslogin.png)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/yslowforlogin.png)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/statisticsregister.png)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/yslowforregister.png)
+
+
+
 
 
 
