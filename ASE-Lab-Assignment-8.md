@@ -23,6 +23,11 @@ Splash screen,Vibrate
 <u>**About the application**</u><br/>
 This is a app where it has login and registration pages for the user. Once the user login he is redirected to the home page where he can know about the movies or TV shows, and using the uClassify REST service user can know the positive and negative analysis of the plot.
 
+Below is the login page where user enters both the email and password which are mandatory to login. Also the user has a button to register if he/she is a first time user.
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/lab8one.JPG)
+
+Below is the registration page where user enters his/her details like Name,Email address,Password,SSO,Phone number to register. 
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/lab8two.JPG)
 
 
  
