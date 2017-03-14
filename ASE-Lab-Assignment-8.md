@@ -2,7 +2,7 @@ Class Id:75<br/>
 Name: Prathyusha Pottabathula
 
 ***
-**Question**
+**# Question**
 
 1. Extend your application created in Lab tutorial 7 with the following: 
 * Use at least one cordova plugin related to your project  
