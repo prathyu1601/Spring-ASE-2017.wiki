@@ -4,7 +4,7 @@ Name: Prathyusha Pottabathula
 ***
 **Question**
 
-1. Extend your application created in Lab tutorial 7 with the following: 
+1. Extend your application created in Lab tutorial 7 with the following: <br/>
 * Use at least one cordova plugin related to your project  
 * Use Yslow to analyse the performance of all your htmls 
 * Deploy your application to your android device
