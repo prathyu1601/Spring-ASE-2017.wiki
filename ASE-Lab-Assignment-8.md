@@ -32,6 +32,10 @@ Below is the registration page where user enters his/her details like Name,Email
 If the user doesn't enter username or password and clicks on Login button, an alert is thrown.
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/lab8six.JPG)
 
+Once the user logs in successfully he/she is redirected to home page where they can search about TV shows or movies.
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/lab8five.JPG)
+
+
 
 
  
