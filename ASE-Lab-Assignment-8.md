@@ -29,5 +29,9 @@ Below is the login page where user enters both the email and password which are 
 Below is the registration page where user enters his/her details like Name,Email address,Password,SSO,Phone number to register. 
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/lab8two.JPG)
 
+If the user doesn't enter username or password and clicks on Login button, an alert is thrown.
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/lab8six.JPG)
+
+
 
  
