@@ -50,6 +50,8 @@ Once the user logs in successfully he/she is redirected to home page where they 
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/yslowforlogin.png)
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/statisticsregister.png)
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/yslowforregister.png)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/statisticshome.JPG)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/yslowhome.JPG)
 
 
 
