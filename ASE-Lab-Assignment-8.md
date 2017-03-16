@@ -41,6 +41,10 @@ Once the user logs in successfully he/she is redirected to home page where they 
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/Screenshot_20170308-110039.png)
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/Screenshot_20170308-110050.png)
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/Screenshot_20170308-110115.png)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/2.jpg)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/3.jpg)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/1.jpg)
+
 
 * Splash screen
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-8/Documentation/Images/14689021_1170221973054995_1301756340_o.png)
