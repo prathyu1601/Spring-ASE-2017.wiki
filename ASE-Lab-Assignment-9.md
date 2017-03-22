@@ -11,7 +11,7 @@ Using Node.js Express Framework, complete the following tasks.
 
 
 **<u>API's Used:</u>**<br/>
-The API's which are used for Mash up are Spofity API and Alchemy Data News API.
+The API's which are used for Mash up are Spofity API and Alchemy Data News API.<br/>
 Alchemy News API: Highly targeted search, trend analysis and historical access to news and blog content.<br/> 
 Spotify API: This API is used to fetch data from the Spotify music catalog and manage user’s playlists and saved music.
 
