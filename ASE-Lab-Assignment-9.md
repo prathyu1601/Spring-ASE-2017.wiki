@@ -9,6 +9,8 @@ Using Node.js Express Framework, complete the following tasks.
 3. Try to use a different web service and create some good use case 
 4. Application should have good UI/UX. 
 
+***
+
 
 **<u>API's Used:</u>**<br/>
 The API's which are used for Mash up are Spofity API and Alchemy Data News API.<br/>
@@ -34,11 +36,11 @@ The below is the API URL to which the keyword is parsed and the top news is fetc
 https://gateway-a.watsonplatform.net/calls/data/GetNews?outputMode=json&start=now-1d&end=now&count=5&q.enriched.url.enrichedTitle.keywords.keyword.text=searchkey&return=enriched.url.url,enriched.url.title&apikey=secretkey (secretkey: client_id ; searchkey: keyword entered in search)
 
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-9/Documentation/Images/5.JPG)
-![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-9/Documentation/Images/Spotify%20JSON%20Parser2.jpg)
 
 * Spotify API
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-9/Documentation/Images/6.JPG)
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-9/Documentation/Images/7.JPG)
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-9/Documentation/Images/Spotify%20JSON%20Parser2.jpg)
 
 
 
