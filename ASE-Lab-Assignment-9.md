@@ -10,11 +10,15 @@ Using Node.js Express Framework, complete the following tasks.
 4. Application should have good UI/UX. 
 
 
-**<u>API's Used:</u>**
+**<u>API's Used:</u>**<br/>
 The API's which are used for Mash up are Spofity API and Alchemy Data News API.
+Alchemy News API: Highly targeted search, trend analysis and historical access to news and blog content.<br/> 
+Spotify API: This API is used to fetch data from the Spotify music catalog and manage user’s playlists and saved music.
 
-**<u>Softwares/Tools Used</u>**
+**<u>Softwares/Tools Used</u>**<br/>
 Webstorm, Angular JS, Node JS, HTML, CSS, Bootstrap
+
+
 
 
 
