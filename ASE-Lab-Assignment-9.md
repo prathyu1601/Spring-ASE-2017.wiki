@@ -9,3 +9,12 @@ Using Node.js Express Framework, complete the following tasks.
 3. Try to use a different web service and create some good use case 
 4. Application should have good UI/UX. 
 
+
+**<u>API's Used:</u>**
+The API's which are used for Mash up are Spofity API and Alchemy Data News API.
+
+**<u>Softwares/Tools Used</u>**
+Webstorm, Angular JS, Node JS, HTML, CSS, Bootstrap
+
+
+
