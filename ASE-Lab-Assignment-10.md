@@ -44,7 +44,7 @@
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-10/Documentation/Images/6-1.JPG)
 
 
-* If the user clicks on Delete link in user details page the respective user will be deleted.
+* If the user clicks on Delete link in user details page the respective user will be deleted.<br/>
 Before Delete
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-10/Documentation/Images/4-1.JPG)
 After Delete
