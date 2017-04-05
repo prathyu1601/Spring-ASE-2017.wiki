@@ -23,6 +23,9 @@
 * Login page where admin logins to fetch members details from Mongo DB
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-10/Documentation/Images/1-1.JPG)
 
+* Sign up page
+![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-10/Documentation/Images/RegisterPage1.JPG)
+
 * If there are no entries in Mongo DB after Admin Login below screen is displayed
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-10/Documentation/Images/2-1.JPG)
 
