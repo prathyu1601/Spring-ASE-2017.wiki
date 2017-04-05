@@ -26,14 +26,11 @@
 * If there are no entries in Mongo DB after Admin Login below screen is displayed
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-10/Documentation/Images/2-1.JPG)
 
-* Connection to Mongo DB is done to fetch user details
-![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-10/Documentation/Images/mongoConn.JPG)
-
 * If new employee has to be inserted, we have to click on 'Click here to add new employee!!!!' which will be redirected to below page.
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-10/Documentation/Images/3-1.JPG)
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-10/Documentation/Images/3-2.JPG)
 
-* Once the user is added successfully the data is stored in Mongo DB and the same is displayed in front-end as shown below.
+* Connection to Mongo DB is done to fetch user details, once the user is added successfully the data is stored in Mongo DB and the same is displayed in front-end as shown below.
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-10/Documentation/Images/8.JPG)
 ![](https://github.com/prathyu1601/Spring-ASE-2017/blob/master/Lab-10/Documentation/Images/4-1.JPG)
 
